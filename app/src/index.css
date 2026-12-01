@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter Tight", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  font-weight: 500;
+  background: #fff;
+  color: #000;
+  letter-spacing: -0.02em;
+}
+
+.bp-card {
+  will-change: transform;
+}
+
+/* Entry animations from design.md: fade + 12px rise, ease [0.25, 0.1, 0.25, 1] */
+@keyframes rise { from { opacity: 0; transform: translateY(12px); } }
+@keyframes fade { from { opacity: 0; } }
+.rise { animation: rise 0.6s cubic-bezier(0.25, 0.1, 0.25, 1) both; }
+.fade { animation: fade 0.6s cubic-bezier(0.25, 0.1, 0.25, 1) both; }
+
+@media (prefers-reduced-motion: reduce) {
+  .bp-card { will-change: auto; }
+  .rise, .fade { animation: none; }
+}

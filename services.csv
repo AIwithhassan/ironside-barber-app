@@ -1,0 +1,10 @@
+name,category,price_usd,duration_minutes,description
+Classic Cut,Haircuts,35,30,"Clipper and scissor cut, washed and styled."
+Skin Fade,Haircuts,42,45,Bald to blended fade with a sharp line-up.
+Scissor Cut,Haircuts,40,45,All-scissor work for longer styles.
+Buzz Cut,Haircuts,25,20,"One guard all over, edges cleaned up."
+Kids Cut,Haircuts,28,35,Ages 12 and under.
+Beard Trim & Line-up,Beard,20,20,"Shape, trim and razor-sharp edges."
+Hot Towel Shave,Beard,35,30,Straight-razor shave with hot towels.
+Cut + Beard,Combos,52,50,Any haircut plus a beard trim.
+The Works,Combos,75,75,"Cut, beard trim and a hot towel finish."
